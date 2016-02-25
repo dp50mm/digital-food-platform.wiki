@@ -1,3 +1,5 @@
-Digital Food projects
+#Introduction
+[Digital Food project](https://github.com/dp50mm/digital-food-platform/wiki/Digital-Food-Project)
 
-[Interactions](https://github.com/dp50mm/digital-food-platform/wiki/Interactions)
+#Pages
+[User Interactions](https://github.com/dp50mm/digital-food-platform/wiki/Interactions)
