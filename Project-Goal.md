@@ -1,4 +1,4 @@
-## Goal
+# Goal
 The aim of the Digital Food project is to enable people to _engage_ again in the production of the food they eat. 
 
 ### Why?
@@ -8,9 +8,11 @@ When we can develop our own relationship to food, we can develop a complete view
 The problem with our relationship with food is that we interact with food from two seemingly incompatible perspectives. 
 
 _The technological/scientific perspective_
+
 Technology innovations in food production come from an objectified scientific perspective on food, focussing on abstract concepts such as energy consumption and related parameters. 
 
 _The experiential/personal perspective_
+
 Our personal experience of food can have all sorts of qualities ranging from taste, emotion, social relations.
 
 ***
@@ -32,4 +34,6 @@ Such a supply chain disconnects us from food by abstracting it to discrete trans
 
 The goal of this project is to transform this food chain towards a chain where the end-consumer is directly connected to the food they consume from both objective and subjective perspective. 
 
-## The solution
+# Solution
+
+By designing an open digital food platform that allows a variety of people to engage with food throughout the growth process. 
