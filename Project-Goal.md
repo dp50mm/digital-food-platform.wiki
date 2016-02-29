@@ -1,5 +1,5 @@
 ## Goal
-The aim of the Digital Food project is to enable people to engage again in the production of the food they eat. 
+The aim of the Digital Food project is to enable people to _engage_ again in the production of the food they eat. 
 
 ### Why?
 When we can develop our own relationship to food, we can develop a complete view of how our body takes shape from the resources in the environment. We are what we eat!
