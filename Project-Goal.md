@@ -1,12 +1,35 @@
+## Goal
 The aim of the Digital Food project is to enable people to engage again in the production of the food they eat. 
 
-## The problem
-Technology innovations in food production comes from an objectified scientific perspective on food, focussing on abstract concepts such as energy consumption and related parameters. This does not take into account our personal embodied relationship with food in daily life. 
+**Vision:** When we can develop our own relationship to food, we can develop a complete view of how our body takes shape from the resources in the environment. We are what we eat!
 
+## The problem
+The problem with our relationship with food is that we interact with food from two seemingly incompatible perspectives. 
+
+_The technological/scientific perspective_
+Technology innovations in food production come from an objectified scientific perspective on food, focussing on abstract concepts such as energy consumption and related parameters. 
+
+_The experiential/personal perspective_
+Our personal experience of food can have all sorts of qualities ranging from taste, emotion, social relations.
+
+***
+
+To summarize
 * **Objective knowledge:** Facts & scientific validation
 * **Subjective knowledge:** Direct experience & perceived qualities
 
 How do these perspectives interact with each other? When do we choose one over the other? When you buy only the end product in the supermarket, do you have a choice?
 
+Choices from both perspectives have an impact on each other. In the current food chain, we mostly interact with the end product and not the entire process. 
+
+From a personal perspective we interact with only the end product.
+
+From a societal (birds-eye) perspective we design the most of the food chain.
+
+The current food chain is a result of international supply and demand in the markets. Through a chain of [economic activity](https://github.com/dp50mm/digital-food-platform/wiki/Food-economics), the final product ends up in the local supermarket. 
+
+Such a supply chain disconnects us from food by abstracting it to discrete transactions.
+
+The goal of this project is to transform this food chain towards a chain where the end-consumer is directly connected to the food they consume from both objective and subjective perspective. 
+
 ## The solution
-Through an open-source development 
