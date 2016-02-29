@@ -1,0 +1,1 @@
+The Digital Food project has various software components. The central system is a Google App Engine App for managing users and collecting and managing the core data streams. The hardware components communicate with this system over the internet through APIs. 
