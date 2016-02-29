@@ -1,9 +1,10 @@
 ## Goal
 The aim of the Digital Food project is to enable people to engage again in the production of the food they eat. 
 
-**Vision:** When we can develop our own relationship to food, we can develop a complete view of how our body takes shape from the resources in the environment. We are what we eat!
+### Vision
+When we can develop our own relationship to food, we can develop a complete view of how our body takes shape from the resources in the environment. We are what we eat!
 
-## The problem
+### The problem
 The problem with our relationship with food is that we interact with food from two seemingly incompatible perspectives. 
 
 _The technological/scientific perspective_
@@ -18,13 +19,12 @@ To summarize
 * **Objective knowledge:** Facts & scientific validation
 * **Subjective knowledge:** Direct experience & perceived qualities
 
+### Questions
 How do these perspectives interact with each other? When do we choose one over the other? When you buy only the end product in the supermarket, do you have a choice?
 
 Choices from both perspectives have an impact on each other. In the current food chain, we mostly interact with the end product and not the entire process. 
 
-From a personal perspective we interact with only the end product.
-
-From a societal (birds-eye) perspective we design the most of the food chain.
+### Disconnect
 
 The current food chain is a result of international supply and demand in the markets. Through a chain of [economic activity](https://github.com/dp50mm/digital-food-platform/wiki/Food-economics), the final product ends up in the local supermarket. 
 
