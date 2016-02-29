@@ -39,3 +39,9 @@ The goal of this project is to transform this food chain towards a chain where t
 # Solution
 
 By designing an open digital food platform that allows a variety of people to engage with food throughout the growth process. 
+
+### Outcomes
+
+* Conceptual (working) prototypes demonstrating how people can be more engaged with food.
+* User-tested experiences, generating knowledge on designing end-consumer interactions with food production systems.
+* Collaborations with related projects in biology, culture and food experiences. 
